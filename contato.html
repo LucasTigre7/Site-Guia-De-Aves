@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato e Registro de Avistamento | Ornitopedia</title>
+  <meta name="description" content="Formulário para registrar avistamentos de aves.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="cabecalho-site">
+    <nav class="barra-nav" aria-label="Navegação principal">
+      <a class="marca-site" href="index.html"><img class="marca-logo" src="imagens/logo-ornitopedia.png" alt="">Ornitopedia</a>
+      <input type="checkbox" id="menu-controle" class="menu-controle" aria-label="Abrir menu">
+      <label for="menu-controle" class="menu-botao">Menu</label>
+      <ul class="menu-lista"><li><a href="index.html">Início</a></li><li class="menu-item-sub"><a href="biomas.html">Biomas Brasileiros</a><ul class="submenu-lista"><li><a href="biomas.html#amazonia">Amazônia</a></li><li><a href="biomas.html#cerrado">Cerrado</a></li><li><a href="biomas.html#mata-atlantica">Mata Atlântica</a></li><li><a href="biomas.html#caatinga">Caatinga</a></li><li><a href="biomas.html#pantanal">Pantanal</a></li><li><a href="biomas.html#pampa">Pampa</a></li></ul></li><li><a href="aves-exoticas.html">Aves Exóticas</a></li><li><a href="dicas.html">Dicas e Preservação</a></li><li><a href="galeria.html">Galeria</a></li><li><a href="contato.html" aria-current="page">Contato e Avistamentos</a></li><li><a href="sobre.html">Sobre o Projeto</a></li></ul>
+    </nav>
+  </header>
+  <main>
+    <section class="topo-pagina">
+      <div class="conteudo-principal">
+        <h1>Contato e Registro de Avistamento</h1>
+        <p>Viu uma ave? Anote aqui o que encontrou.</p>
+      </div>
+    </section>
+    <section class="conteudo-principal secao-texto" id="contato-formulario" aria-labelledby="formulario-titulo">
+      <h2 class="bioma-titulo" id="formulario-titulo">Registre seu avistamento</h2>
+      <form id="formulario-avistamento" class="formulario-avistamento" novalidate>
+        <div class="campo-grupo"> <label for="campo-especie">Espécie (ou descreva a ave)</label>
+          <input type="text" id="campo-especie" name="especie" required></div>
+        <div class="campo-grupo"> <label for="campo-bioma">Bioma</label>
+          <select id="campo-bioma" name="bioma" required><option value="">Escolha uma opção </option><option value="amazonia">Amazônia</option><option value="cerrado">Cerrado</option><option value="mata-atlantica">Mata Atlântica</option><option value="caatinga">Caatinga</option><option value="pantanal">Pantanal</option><option value="pampa">Pampa</option><option value="urbano">Cidade ou parque</option><option value="nao-sei">Não sei</option></select></div>
+        <div class="campo-grupo"> <label for="campo-local">Local (cidade, parque ou trilha) </label>
+          <input type="text" id="campo-local" name="local" required></div>
+        <div class="campo-grupo"> <label for="campo-data">Data</label>
+          <input type="date" id="campo-data" name="data" required></div>
+        <div class="campo-grupo"> <label for="campo-observacoes">Observações</label>
+          <textarea id="campo-observacoes" name="observacoes" rows="4"></textarea></div>
+        <p class="formulario-aviso">Não escreva dados pessoais, como telefone ou endereço de casa.</p>
+        <button type="submit" class="botao-principal">Registrar avistamento</button>
+        <p id="formulario-mensagem" class="formulario-mensagem" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="rodape-site">
+    <p>Ornitopedia - Guia de Aves &middot; Projeto escolar educativo &middot; <a href="sobre.html#creditos-identificacao">Créditos</a></p>
+  </footer>
+  <script>
+    (function () {
+      var form = document.getElementById("formulario-avistamento");
+      var msg = document.getElementById("formulario-mensagem");
+      var data = document.getElementById("campo-data");
+      var hoje = new Date();
+      data.max = hoje.getFullYear() + "-" + String(hoje.getMonth() + 1).padStart(2, "0") + "-" + String(hoje.getDate()).padStart(2, "0");
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var faltam = [];
+        ["campo-especie", "campo-bioma", "campo-local", "campo-data"].forEach(function (id) {
+          var c = document.getElementById(id);
+          if (!c.value) { faltam.push(c.previousElementSibling.textContent); }
+        });
+        msg.className = "formulario-mensagem";
+        if (faltam.length) {
+          msg.classList.add("formulario-erro");
+          msg.textContent = "Preencha os campos: " + faltam.join(", ") + ".";
+          return;
+        }
+        msg.classList.add("formulario-ok");
+        msg.textContent = "Avistamento registrado: " + document.getElementById("campo-especie").value + ", em " + document.getElementById("campo-local").value + ". Obrigado por ajudar a conhecer as aves!";
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>

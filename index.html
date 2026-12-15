@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guia de Aves | Observação de aves no Brasil</title>
+  <meta name="description" content="Site educativo sobre aves do Brasil: biomas, aves exóticas, dicas de observação responsável e registro de avistamentos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="cabecalho-site">
+    <nav class="barra-nav" aria-label="Navegação principal">
+      <a class="marca-site" href="index.html"><img class="marca-logo" src="imagens/logo.png" alt="">Ornitopedia</a>
+      <input type="checkbox" id="menu-controle" class="menu-controle" aria-label="Abrir menu">
+      <label for="menu-controle" class="menu-botao">Menu</label>
+      <ul class="menu-lista">
+        <li><a href="index.html" aria-current="page">Início</a></li>
+        <li class="menu-item-sub">
+          <a href="biomas.html">Biomas Brasileiros</a>
+          <ul class="submenu-lista">
+            <li> <a href="biomas.html#amazonia">Amazônia</a></li>
+            <li> <a href="biomas.html#cerrado">Cerrado</a></li>
+            <li> <a href="biomas.html#mata-atlantica">Mata Atlântica</a></li>
+            <li> <a href="biomas.html#caatinga">Caatinga</a></li>
+            <li> <a href="biomas.html#pantanal">Pantanal</a></li>
+            <li> <a href="biomas.html#pampa">Pampa</a></li>
+          </ul>
+        </li>
+        <li> <a href="aves-exoticas.html">Aves Exóticas</a></li>
+        <li> <a href="dicas.html">Dicas e Preservação</a></li>
+        <li> <a href="galeria.html">Galeria</a></li>
+        <li> <a href="contato.html">Contato e Avistamentos</a></li>
+        <li> <a href="sobre.html">Sobre o Projeto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Abertura -->
+    <section class="heroi-inicio" id="heroi-inicio">
+      <div class="conteudo-principal">
+        <h1 class="heroi-titulo">Conheça as aves do Brasil</h1>
+        <p class="heroi-texto">Descubra aves de cada bioma, aprenda a observá-las sem prejudicá-las e registre as aves que você encontrar.</p>
+        <div class="botoes-heroi">
+          <a class="botao-principal" href="biomas.html">Explorar os biomas</a>
+          <a class="botao-secundario" href="contato.html#formulario-avistamento">Registrar um avistamento</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atalhos para os biomas -->
+    <section class="conteudo-principal" id="inicio-biomas" aria-labelledby="inicio-biomas-titulo">
+      <h2 class="secao-inicio-titulo" id="inicio-biomas-titulo">Escolha um bioma</h2>
+      <p class="secao-inicio-texto">Cada região do Brasil tem aves diferentes. Comece por aquela que você mais quer conhecer.</p>
+      <div class="biomas-atalhos">
+        <a class="atalho-bioma" href="biomas.html#amazonia">
+          <h3>Amazônia</h3>
+          <p>Aves da maior floresta tropical do país.</p>
+        </a>
+        <a class="atalho-bioma" href="biomas.html#cerrado">
+          <h3>Cerrado</h3>
+          <p>Aves de campos, matas de galeria e árvores retorcidas.</p>
+        </a>
+        <a class="atalho-bioma" href="biomas.html#mata-atlantica">
+          <h3>Mata Atlântica</h3>
+          <p>Aves da floresta que cobre boa parte do litoral.</p>
+        </a>
+        <a class="atalho-bioma" href="biomas.html#caatinga">
+          <h3>Caatinga</h3>
+          <p>Aves adaptadas ao clima seco do sertão.</p>
+        </a>
+        <a class="atalho-bioma" href="biomas.html#pantanal">
+          <h3>Pantanal</h3>
+          <p>Aves de áreas alagadas e rios.</p>
+        </a>
+        <a class="atalho-bioma" href="biomas.html#pampa">
+          <h3>Pampa</h3>
+          <p>Aves dos campos abertos do sul.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Como usar o guia -->
+    <section class="faixa-passos" id="inicio-como-usar" aria-labelledby="inicio-como-usar-titulo">
+      <div class="conteudo-principal">
+        <h2 class="secao-inicio-titulo" id="inicio-como-usar-titulo">Como usar este guia</h2>
+        <ol class="lista-passos">
+          <li>
+            <strong>Conheça as espécies</strong>
+            Veja fotos, nomes, habitat, alimentação e curiosidades em <a href="biomas.html">Biomas</a> e <a href="aves-exoticas.html">Aves Exóticas</a>.
+          </li>
+          <li>
+            <strong>Observe com cuidado</strong>
+            Leia as <a href="dicas.html">dicas de observação e preservação</a> antes de sair para ver aves.
+          </li>
+          <li>
+            <strong>Registre o que viu</strong>
+            Anote espécie, local e data no <a href="contato.html#formulario-avistamento">formulário de avistamento</a>.
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Chamada para a galeria -->
+    <section class="conteudo-principal secao-texto" id="inicio-galeria">
+      <h2 class="secao-inicio-titulo">Peças visuais do projeto</h2>
+      <p class="secao-inicio-texto">Veja os banners, a publicação e o story criados no Canva para divulgar a observação responsável de aves.</p>
+      <a class="botao-secundario" href="galeria.html">Ver a galeria</a>
+    </section>
+  </main>
+
+  <footer class="rodape-site">
+    <p>Ornitopedia - Guia de Aves &middot; Projeto escolar educativo &middot; <a href="sobre.html">Créditos</a></p>
+  </footer>
+
+</body>
+</html>

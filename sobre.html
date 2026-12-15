@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Sobre o Projeto | Guia de Aves </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="cabecalho-site">
+    <nav class="barra-nav" aria-label="Navegação principal">
+      <a class="marca-site" href="index.html"> <img class="marca-logo" src="imagens/logo.png" alt=""> Ornitopedia </a>
+      <input type="checkbox" id="menu-controle" class="menu-controle" aria-label="Abrir menu">
+      <label for="menu-controle" class="menu-botao"> Menu </label>
+      <ul class="menu-lista">
+        <li> <a href="index.html"> Início </a> </li>
+        <li class="menu-item-sub">
+          <a href="biomas.html"> Biomas Brasileiros </a>
+          <ul class="submenu-lista">
+            <li><a href="biomas.html#amazonia"> Amazônia </a> </li>
+            <li><a href="biomas.html#cerrado"> Cerrado </a> </li>
+            <li><a href="biomas.html#mata-atlantica"> Mata Atlântica </a> </li>
+            <li><a href="biomas.html#caatinga"> Caatinga </a> </li>
+            <li><a href="biomas.html#pantanal"> Pantanal </a> </li>
+            <li> <a href="biomas.html#pampa"> Pampa </a> </li>
+          </ul>
+        </li>
+        <li> <a href="aves-exoticas.html">Aves Exóticas </a> </li>
+        <li> <a href="dicas.html">Dicas e Preservação </a> </li>
+        <li> <a href="galeria.html">Galeria </a> </li>
+        <li> <a href="contato.html">Contato e Avistamentos </a> </li>
+        <li> <a href="sobre.html" aria-current="page"> Sobre o Projeto </a> </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="topo-pagina">
+      <div class="conteudo-principal">
+        <h1> Sobre o Projeto </h1>
+        <p> O Guia de Aves é um site educativo feito para ajudar as pessoas a conhecer, observar e proteger as aves do Brasil e algumas aves exóticas. </p>
+      </div>
+    </section>
+
+    <section class="conteudo-principal secao-texto" id="sobre-objetivo">
+      <h2> Nosso objetivo </h2>
+      <p> Reunir informações confiáveis sobre espécies reais, mostrar boas práticas de observação responsável e incentivar o cuidado com a natureza. </p>
+      <!-- Edite este texto com a descrição do seu grupo. -->
+    </section>
+
+    <section class="conteudo-principal secao-texto" id="sobre-acesso">
+      <h2> Acesse o site </h2>
+      <img class="qr-site" src="imagens/qr%20code.png" alt="QR code para abrir o site no celular" width="160" height="160">
+      <p> Aponte a câmera do celular para o código e abra o site. </p>
+    </section>
+
+    <!-- ================= CRÉDITOS E IDENTIFICAÇÃO ACADÊMICA ================= -->
+    <section class="secao-creditos" id="creditos-identificacao" aria-labelledby="creditos-titulo">
+      <div class="conteudo-principal">
+        <h2 class="creditos-titulo" id="creditos-titulo"> Créditos e identificação acadêmica </h2>
+        <p class="creditos-intro"> Conheça quem criou este projeto, onde ele foi feito e de onde vieram as informações e imagens. </p>
+
+        <div class="creditos-grade">
+
+          <article class="cartao-credito" id="cartao-integrantes">
+            <h3 class="cartao-titulo"> Integrantes </h3>
+            <ul class="cartao-lista">
+              <li> Lucas Tigre De Oliveira </li>
+              <li> Hugo dos Santos Souza </li>
+              <li> Pedro Henrique Bezerra </li>
+              <li> Arthur Mola Falcão </li>
+            </ul>
+          </article>
+
+          <article class="cartao-credito" id="cartao-turma">
+            <h3 class="cartao-titulo"> Turma </h3>
+            <p class="cartao-texto"> Série ou curso: <strong> 1º Mod Informatica para Internet </strong> </p>
+            <p class="cartao-texto"> Escola: <strong> ETEC De Guarulhos </strong> </p>
+          </article>
+
+          <article class="cartao-credito" id="cartao-disciplinas">
+            <h3 class="cartao-titulo"> Disciplinas </h3>
+            <ul class="cartao-lista cartao-lista-simples">
+              <li> Analises de projetos Web </li>
+              <li> Interface Web </li>
+              <li> Arte Digital </li>
+            </ul>
+          </article>
+
+          <article class="cartao-credito" id="cartao-professores">
+            <h3 class="cartao-titulo"> Professor </h3>
+            <ul class="cartao-lista">
+              <li> Jefferson Brandão </li>
+            </ul>
+          </article>
+
+          <article class="cartao-credito" id="cartao-ferramentas">
+            <h3 class="cartao-titulo">Ferramentas</h3>
+            <ul class="cartao-lista cartao-lista-simples">
+              <li> VS Code (editor de código) </li>
+              <li>HTML5 e CSS3 (estrutura e estilo) </li>
+              <li> Canva (3 banners, 1 publicação e 1 story) </li>
+              <li> Navegador de internet (testes e pesquisa) </li>
+            </ul>
+          </article>
+
+          <article class="cartao-credito cartao-credito-fontes" id="cartao-creditos-fontes">
+            <h3 class="cartao-titulo"> Créditos e Fontes </h3>
+            <p class="cartao-texto"> Referências consultadas: </p>
+            <ul class="cartao-lista cartao-lista-simples">
+              <li> WikiAves </li>
+              <li> eBird </li>
+              <li> CBRO (Comitê Brasileiro de Registros Ornitológicos) </li>
+              <li> ICMBio </li>
+            </ul>
+            <p class="cartao-nota">Imagens: o autor e a origem de cada foto aparecem na legenda dela, em cada página do site. <a href="galeria.html#creditos-imagens">Ver lista de imagens</a>.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape-site">
+    <p> Ornitopedia - Guia de Aves &middot; Projeto escolar educativo </p>
+  </footer>
+
+</body>
+</html>

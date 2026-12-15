@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biomas Brasileiros | Guia de Aves</title>
+  <meta name="description" content="Conheça uma ave de cada bioma brasileiro: Amazônia, Cerrado, Mata Atlântica, Caatinga, Pantanal e Pampa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="cabecalho-site">
+    <nav class="barra-nav" aria-label="Navegação principal">
+      <a class="marca-site" href="index.html"> <img class="marca-logo" src="imagens/logo.png" alt=""> Ornitopedia </a>
+      <input type="checkbox" id="menu-controle" class="menu-controle" aria-label="Abrir menu">
+      <label for="menu-controle" class="menu-botao"> Menu </label>
+      <ul class="menu-lista">
+        <li> <a href="index.html"> Início </a> </li>
+        <li class="menu-item-sub">
+          <a href="biomas.html" aria-current="page"> Biomas Brasileiros </a>
+          <ul class="submenu-lista">
+            <li> <a href="biomas.html#amazonia"> Amazônia </a> </li>
+            <li> <a href="biomas.html#cerrado"> Cerrado </a> </li>
+            <li> <a href="biomas.html#mata-atlantica"> Mata Atlântica </a> </li>
+            <li> <a href="biomas.html#caatinga">Caatinga</a> </li>
+            <li> <a href="biomas.html#pantanal"> Pantanal </a> </li>
+            <li> <a href="biomas.html#pampa"> Pampa </a> </li>
+          </ul>
+        </li>
+        <li> <a href="aves-exoticas.html"> Aves Exóticas </a> </li>
+        <li> <a href="dicas.html"> Dicas e Preservação </a> </li>
+        <li> <a href="galeria.html"> Galeria </a> </li>
+        <li> <a href="contato.html"> Contato e Avistamentos </a> </li>
+        <li><a href="sobre.html"> Sobre o Projeto </a> </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="topo-pagina">
+      <div class="conteudo-principal">
+        <h1> Biomas Brasileiros </h1>
+        <p> O Brasil tem seis grandes biomas, e cada um abriga aves diferentes. Escolha um bioma para conhecer as aves de cada um. </p>
+        <nav class="menu-biomas-pagina" aria-label="Ir para um bioma">
+          <a href="#amazonia"> Amazônia </a>
+          <a href="#cerrado"> Cerrado </a>
+          <a href="#mata-atlantica"> Mata Atlântica </a>
+          <a href="#caatinga"> Caatinga </a>
+          <a href="#pantanal"> Pantanal </a>
+          <a href="#pampa"> Pampa </a>
+        </nav>
+      </div>
+    </section>
+
+    <div class="conteudo-principal">
+      <section class="secao-bioma" id="amazonia" aria-labelledby="amazonia-titulo">
+        <h2 class="bioma-titulo" id="amazonia-titulo"> Amazônia </h2>
+        <p class="bioma-intro"> A maior floresta tropical do país, com árvores muito altas e muita chuva o ano todo. </p>
+        <div class="lista-especies">
+          <article class="cartao-especie" id="especie-galo-da-serra">
+            <figure class="especie-foto">
+              <img src="imagens/galo-da-serra.png" alt="Foto de Galo-da-serra" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome"> Galo-da-serra </h3>
+              <em class="especie-cientifico"> Rupicola rupicola </em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat </dt> <dd> Florestas úmidas do norte da Amazônia, perto de rochas e cavernas</dd>
+                <dt> Alimentação </dt> <dd> Frutos e alguns insetos</dd>
+                <dt> Tamanho </dt> <dd> Cerca de 30 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> os machos se reúnem para dançar e disputar a atenção das fêmeas.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-arara-vermelha">
+            <figure class="especie-foto">
+              <img src="imagens/arara-vermelha.png" alt="Foto de Arara-vermelha-grande" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Arara-vermelha-grande</h3>
+              <em class="especie-cientifico">Ara chloropterus</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat </dt> <dd> Florestas tropicais úmidas, principalmente na Amazônia</dd>
+                <dt> Alimentação </dt> <dd> Sementes, frutos e castanhas</dd>
+                <dt> Tamanho </dt> <dd> Cerca de 90 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> ela costuma visitar barrancos de argila e comer um pouco dessa terra.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-araponga-da-amazonia">
+            <figure class="especie-foto">
+              <img src="imagens/araponga-da-amazonia.png" alt="Foto de Araponga-da-amazônia" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Araponga-da-amazônia</h3>
+              <em class="especie-cientifico">Procnias albus</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat </dt> <dd> Florestas altas do norte da Amazônia </dd>
+                <dt> Alimentação </dt> <dd> Frutos </dd>
+                <dt> Tamanho </dt> <dd> Cerca de 28 cm de comprimento </dd>
+              </dl>
+              <p class="especie-curiosidade"> <strong> Curiosidade: </strong> o macho é todo branco, tem filamentos pretos que pendem do bico e um canto muito forte.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-sete-cores-da-amazonia">
+            <figure class="especie-foto">
+              <img src="imagens/sete-cores-da-amazonia.png" alt="Foto de Sete-cores-da-amazônia" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Sete-cores-da-amazônia</h3>
+              <em class="especie-cientifico">Tangara chilensis</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Florestas e bordas de mata da Amazônia</dd>
+                <dt>Alimentação</dt><dd>Frutos e pequenos insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 14 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> em inglês ela é chamada de "paradise tanager", que quer dizer "saíra do paraíso".</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao-bioma" id="cerrado" aria-labelledby="cerrado-titulo">
+        <h2 class="bioma-titulo" id="cerrado-titulo">Cerrado</h2>
+        <p class="bioma-intro">Um bioma de campos, arbustos e árvores de troncos retorcidos, com uma estação seca bem marcada.</p>
+        <div class="lista-especies">
+          <article class="cartao-especie" id="especie-tiziu">
+            <figure class="especie-foto">
+              <img src="imagens/tiziu.png" alt="Foto de Tiziu" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Tiziu</h3>
+              <em class="especie-cientifico">Volatinia jacarina</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Campos abertos e pastos</dd>
+                <dt>Alimentação</dt><dd>Sementes de capim e pequenos insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 11 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> o macho dá pequenos saltos no ar enquanto canta.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-soldadinho">
+            <figure class="especie-foto">
+              <img src="imagens/soldadinho.png" alt="Foto de Soldadinho" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Soldadinho</h3>
+              <em class="especie-cientifico">Antilophia galeata</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Matas de galeria do Cerrado, perto de rios</dd>
+                <dt>Alimentação</dt><dd>Frutos e pequenos insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 14 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> o macho é preto com crista vermelha, e a fêmea é verde.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-saira-amarela">
+            <figure class="especie-foto">
+              <img src="imagens/saira-amarela.png" alt="Foto de Saíra-amarela" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Saíra-amarela</h3>
+              <em class="especie-cientifico">Tangara cayana</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Cerrado e bordas de mata</dd>
+                <dt>Alimentação</dt><dd>Frutos, néctar e pequenos insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 14 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> o macho tem cores mais vivas que a fêmea.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-canario-da-terra">
+            <figure class="especie-foto">
+              <img src="imagens/canario-da-terra.png" alt="Foto de Canário-da-terra" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Canário-da-terra</h3>
+              <em class="especie-cientifico">Sicalis flaveola</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Campos, pastos e áreas urbanas</dd>
+                <dt>Alimentação</dt><dd>Sementes</dd>
+                <dt>Tamanho</dt><dd>Cerca de 13 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> o canto bonito faz dele alvo de captura ilegal, o que ameaça as populações livres.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao-bioma" id="mata-atlantica" aria-labelledby="mata-atlantica-titulo">
+        <h2 class="bioma-titulo" id="mata-atlantica-titulo">Mata Atlântica</h2>
+        <p class="bioma-intro">A floresta que acompanha o litoral. Hoje restam apenas partes dela, por isso preservar é importante.</p>
+        <div class="lista-especies">
+          <article class="cartao-especie" id="especie-tucano-de-bico-verde">
+            <figure class="especie-foto">
+              <img src="imagens/tucano-de-bico-verde.png" alt="Foto de Tucano-de-bico-verde" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Tucano-de-bico-verde</h3>
+              <em class="especie-cientifico">Ramphastos dicolorus</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Florestas da Mata Atlântica do Sudeste e do Sul</dd>
+                <dt>Alimentação</dt><dd>Frutos, insetos e ovos de outras aves</dd>
+                <dt>Tamanho</dt><dd>Cerca de 48 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> o bico é grande, mas leve, porque tem muitos pequenos espaços de ar.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-saira-sete-cores">
+            <figure class="especie-foto">
+              <img src="imagens/saira-sete-cores.png" alt="Foto de Saíra-sete-cores" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Saíra-sete-cores</h3>
+              <em class="especie-cientifico">Tangara seledon</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Florestas e bordas de mata da Mata Atlântica</dd>
+                <dt>Alimentação</dt><dd>Frutos, néctar e pequenos insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 13 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> o nome vem das várias cores da plumagem, que a tornam uma das aves mais coloridas da floresta.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-jacutinga">
+            <figure class="especie-foto">
+              <img src="imagens/jacutinga.png" alt="Foto de Jacutinga" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Jacutinga</h3>
+              <em class="especie-cientifico">Aburria jacutinga</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Florestas da Mata Atlântica</dd>
+                <dt>Alimentação</dt><dd>Frutos, como os do palmito-juçara</dd>
+                <dt>Tamanho</dt><dd>Cerca de 70 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> ao comer frutos e espalhar as sementes, ela ajuda a floresta a se renovar.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-beija-flor-tesoura">
+            <figure class="especie-foto">
+              <img src="imagens/beija-flor-tesoura.png" alt="Foto de Beija-flor-tesoura" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Beija-flor-tesoura</h3>
+              <em class="especie-cientifico">Eupetomena macroura</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Bordas de mata, parques e cidades</dd>
+                <dt>Alimentação</dt><dd>Néctar e pequenos insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 17 cm de comprimento, com a cauda</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> a cauda longa lembra uma tesoura, e ele defende suas flores até de aves maiores.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao-bioma" id="caatinga" aria-labelledby="caatinga-titulo">
+        <h2 class="bioma-titulo" id="caatinga-titulo">Caatinga</h2>
+        <p class="bioma-intro">Bioma típico do sertão nordestino, de clima quente e seco e plantas adaptadas à falta de água.</p>
+        <div class="lista-especies">
+          <article class="cartao-especie" id="especie-ararinha-azul">
+            <figure class="especie-foto">
+              <img src="imagens/ararinha-azul.png" alt="Foto de Ararinha-azul" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Ararinha-azul</h3>
+              <em class="especie-cientifico">Cyanopsitta spixii</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Caatinga do norte da Bahia, perto de rios e matas de caraibeira</dd>
+                <dt>Alimentação</dt><dd>Sementes e frutos de plantas da Caatinga</dd>
+                <dt>Tamanho</dt><dd>Cerca de 57 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> ela foi considerada extinta na natureza e voltou a ser solta na Caatinga a partir de 2022, em um programa de reintrodução.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-pomba-asa-branca">
+            <figure class="especie-foto">
+              <img src="imagens/pomba-asa-branca.png" alt="Foto de Pomba-asa-branca" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Pomba-asa-branca</h3>
+              <em class="especie-cientifico">Patagioenas picazuro</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Áreas abertas e matas secas, incluindo a Caatinga</dd>
+                <dt>Alimentação</dt><dd>Sementes e frutos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 34 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> o nome "asa-branca" ficou famoso na canção de Luiz Gonzaga sobre o sertão.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-cardeal-do-nordeste">
+            <figure class="especie-foto">
+              <img src="imagens/cardeal-do-nordeste.png" alt="Foto de Cardeal-do-nordeste" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Cardeal-do-nordeste</h3>
+              <em class="especie-cientifico">Paroaria dominicana</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Caatinga e bordas de mata do Nordeste</dd>
+                <dt>Alimentação</dt><dd>Sementes, frutos e insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 17 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> é uma ave típica do Nordeste, com a cabeça e o peito vermelhos.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-soldadinho-do-araripe">
+            <figure class="especie-foto">
+              <img src="imagens/soldadinho-do-araripe.png" alt="Foto de Soldadinho-do-araripe" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Soldadinho-do-araripe</h3>
+              <em class="especie-cientifico">Antilophia bokermanni</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Matas úmidas perto de nascentes na Chapada do Araripe, no Ceará</dd>
+                <dt>Alimentação</dt><dd>Frutos e pequenos insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 15 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> ele só vive em uma pequena região do Ceará e é uma das aves mais ameaçadas do Brasil.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao-bioma" id="pantanal" aria-labelledby="pantanal-titulo">
+        <h2 class="bioma-titulo" id="pantanal-titulo">Pantanal</h2>
+        <p class="bioma-intro">Uma das maiores planícies alagáveis do mundo, onde as águas sobem e descem a cada ano.</p>
+        <div class="lista-especies">
+          <article class="cartao-especie" id="especie-tuiuiu">
+            <figure class="especie-foto">
+              <img src="imagens/tuiuiu.png" alt="Foto de Tuiuiú" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Tuiuiú</h3>
+              <em class="especie-cientifico">Jabiru mycteria</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Áreas alagadas, rios e lagoas</dd>
+                <dt>Alimentação</dt><dd>Peixes, moluscos e pequenos répteis</dd>
+                <dt>Tamanho</dt><dd>Até cerca de 1,4 m de altura</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> o tuiuiú é conhecido como a ave-símbolo do Pantanal.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-arara-azul-grande">
+            <figure class="especie-foto">
+              <img src="imagens/arara-azul-grande.png" alt="Foto de Arara-azul-grande" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Arara-azul-grande</h3>
+              <em class="especie-cientifico">Anodorhynchus hyacinthinus</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Pantanal, cerrado e palmeirais</dd>
+                <dt>Alimentação</dt><dd>Frutos de palmeiras, como o acuri e a bocaiúva</dd>
+                <dt>Tamanho</dt><dd>Cerca de 1 m de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> é considerada o maior papagaio do mundo em comprimento.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-gaviao-belo">
+            <figure class="especie-foto">
+              <img src="imagens/gaviao-belo.png" alt="Foto de Gavião-belo" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Gavião-belo</h3>
+              <em class="especie-cientifico">Busarellus nigricollis</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Áreas alagadas, margens de rios e lagoas</dd>
+                <dt>Alimentação</dt><dd>Principalmente peixes</dd>
+                <dt>Tamanho</dt><dd>Cerca de 50 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> as solas dos pés têm pequenos espinhos que ajudam a segurar peixes escorregadios.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-sariema">
+            <figure class="especie-foto">
+              <img src="imagens/sariema.png" alt="Foto de Seriema" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Seriema</h3>
+              <em class="especie-cientifico">Cariama cristata</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Campos abertos e áreas de cerrado</dd>
+                <dt>Alimentação</dt><dd>Insetos, pequenos répteis e sementes</dd>
+                <dt>Tamanho</dt><dd>Cerca de 70 a 90 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> ela passa a maior parte do tempo andando no chão e tem um canto forte, que se ouve de longe.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao-bioma" id="pampa" aria-labelledby="pampa-titulo">
+        <h2 class="bioma-titulo" id="pampa-titulo">Pampa</h2>
+        <p class="bioma-intro">Bioma de campos abertos do sul do país, com poucas árvores e muito vento.</p>
+        <div class="lista-especies">
+          <article class="cartao-especie" id="especie-quero-quero">
+            <figure class="especie-foto">
+              <img src="imagens/quero-quero.png" alt="Foto de Quero-quero" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Quero-quero</h3>
+              <em class="especie-cientifico">Vanellus chilensis</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Campos abertos, pastos e áreas próximas à água</dd>
+                <dt>Alimentação</dt><dd>Insetos, minhocas e outros invertebrados</dd>
+                <dt>Tamanho</dt><dd>Cerca de 35 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> ela grita bem alto quando alguém se aproxima do ninho, que fica no chão, e por isso é chamada de "sentinela" dos campos.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-joao-de-barro">
+            <figure class="especie-foto">
+              <img src="imagens/joao-de-barro.png" alt="Foto de João-de-barro" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">João-de-barro</h3>
+              <em class="especie-cientifico">Furnarius rufus</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Campos, áreas abertas e cidades</dd>
+                <dt>Alimentação</dt><dd>Insetos, outros invertebrados e sementes</dd>
+                <dt>Tamanho</dt><dd>Cerca de 18 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> ele constrói o ninho de barro, em forma de forno, sobre postes e galhos.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-noivinha-de-rabo-preto">
+            <figure class="especie-foto">
+              <img src="imagens/noivinha-de-rabo-preto.png" alt="Foto de Noivinha-de-rabo-preto" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Noivinha-de-rabo-preto</h3>
+              <em class="especie-cientifico">Xolmis dominicanus</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Campos úmidos e banhados do sul do Brasil</dd>
+                <dt>Alimentação</dt><dd>Insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 15 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> ela depende de campos nativos com vegetação alta, por isso é ameaçada pela perda desse ambiente.</p>
+            </div>
+          </article>
+          <article class="cartao-especie" id="especie-cardeal-de-topete-vermelho">
+            <figure class="especie-foto">
+              <img src="imagens/cardeal-de-topete-vermelho.png" alt="Foto de Cardeal-de-topete-vermelho" loading="lazy">
+            </figure>
+            <div class="especie-corpo">
+              <h3 class="especie-nome">Cardeal-de-topete-vermelho</h3>
+              <em class="especie-cientifico">Paroaria coronata</em>
+              <dl class="ficha-tecnica">
+                <dt>Habitat</dt><dd>Beira de rios, banhados e matas abertas do sul</dd>
+                <dt>Alimentação</dt><dd>Sementes, frutos e insetos</dd>
+                <dt>Tamanho</dt><dd>Cerca de 19 cm de comprimento</dd>
+              </dl>
+              <p class="especie-curiosidade"><strong>Curiosidade:</strong> o topete vermelho é a marca da espécie e a diferencia do cardeal-do-nordeste.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="rodape-site">
+    <p>Ornitopedia - Guia de Aves &middot; Projeto escolar educativo &middot; <a href="sobre.html">Créditos</a></p>
+  </footer>
+
+</body>
+</html>

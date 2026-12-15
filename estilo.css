@@ -1,0 +1,225 @@
+/* Guia de Aves - Paleta Verde | estilo compartilhado */
+:root {
+  --verde-floresta: #526b4d;
+  --verde-folha: #526b4d;
+  --verde-musgo: #e9e2d0;
+  --branco: #f8f7f1;
+  --ceu: #e9e2d0;
+  --tronco: #795c43;
+  --texto: #2b2a26;
+  --texto-suave: #5a5548;
+  --borda: #d3cab0;
+  --verde-suave: #a8b69a;
+  --raio: 14px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Nunito Sans", "Segoe UI", system-ui, sans-serif;
+  color: var(--texto);
+  background: var(--branco);
+  line-height: 1.65;
+}
+h1, h2, h3 { font-family: "Merriweather", Georgia, serif; line-height: 1.25; color: var(--verde-floresta); }
+a { color: var(--verde-folha); }
+a:focus-visible, button:focus-visible, .menu-botao:focus-visible {
+  outline: 3px solid var(--tronco); outline-offset: 2px;
+}
+
+/* ---------- Navegação ---------- */
+.cabecalho-site { background: var(--verde-floresta); position: sticky; top: 0; z-index: 20; }
+.barra-nav {
+  max-width: 1100px; margin: 0 auto; padding: 0.75rem 1.25rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+}
+.marca-site { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--branco); font-family: "Merriweather", Georgia, serif; font-weight: 700; text-decoration: none; }
+.menu-controle { position: absolute; opacity: 0; pointer-events: none; }
+.menu-botao { display: none; color: var(--branco); border: 1px solid #ffffff80; border-radius: 8px; padding: 0.35rem 0.8rem; cursor: pointer; }
+.menu-lista { list-style: none; display: flex; gap: 0.25rem; align-items: center; }
+.menu-lista a { color: var(--branco); text-decoration: none; padding: 0.5rem 0.7rem; border-radius: 8px; display: block; font-size: 0.95rem; }
+.menu-lista a:hover, .menu-lista a[aria-current="page"] { background: #ffffff26; }
+.menu-item-sub { position: relative; }
+.submenu-lista {
+  list-style: none; display: none; position: absolute; left: 0; top: 100%;
+  background: var(--branco); border: 1px solid var(--borda); border-radius: 10px;
+  min-width: 190px; padding: 0.4rem; box-shadow: 0 6px 18px #0002;
+}
+.submenu-lista a { color: var(--verde-floresta); }
+.submenu-lista a:hover { background: var(--verde-musgo); }
+.menu-item-sub:hover .submenu-lista, .menu-item-sub:focus-within .submenu-lista { display: block; }
+
+/* ---------- Páginas ---------- */
+.conteudo-principal { max-width: 1100px; margin: 0 auto; padding: 2.5rem 1.25rem; }
+.topo-pagina { background: linear-gradient(180deg, var(--ceu), var(--branco)); }
+.topo-pagina .conteudo-principal { padding-bottom: 1rem; }
+.topo-pagina h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 0.75rem; }
+.topo-pagina p { max-width: 62ch; color: var(--texto-suave); }
+
+.secao-texto { max-width: 70ch; }
+.secao-texto h2 { margin: 1.5rem 0 0.5rem; }
+
+/* ---------- Créditos e identificação acadêmica ---------- */
+.secao-creditos { background: var(--verde-musgo); border-top: 6px solid var(--verde-floresta); }
+.creditos-titulo { font-size: clamp(1.5rem, 3vw, 2rem); }
+.creditos-intro { max-width: 62ch; color: var(--texto-suave); margin: 0.5rem 0 1.75rem; }
+
+.creditos-grade {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colunas x 2 linhas */
+  gap: 1.25rem;
+}
+.cartao-credito {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-top: 5px solid var(--verde-folha);
+  border-radius: var(--raio);
+  padding: 1.25rem 1.25rem 1.4rem;
+}
+.cartao-credito-fontes { border-top-color: var(--tronco); }
+.cartao-titulo { font-size: 1.1rem; margin-bottom: 0.6rem; }
+.cartao-texto { font-size: 0.95rem; color: var(--texto-suave); }
+.cartao-lista { list-style: none; }
+.cartao-lista li { padding: 0.3rem 0; border-bottom: 1px dashed var(--borda); font-size: 0.95rem; }
+.cartao-lista li:last-child { border-bottom: 0; }
+.cartao-lista-simples { padding-left: 1.1rem; list-style: disc; }
+.cartao-lista-simples li { border: 0; padding: 0.2rem 0; }
+.cartao-nota { margin-top: 0.75rem; font-size: 0.85rem; color: var(--texto-suave); }
+
+.rodape-site { background: var(--verde-floresta); color: var(--branco); text-align: center; padding: 1.25rem; font-size: 0.9rem; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 960px) {
+  .creditos-grade { grid-template-columns: repeat(2, 1fr); } /* tablet */
+}
+@media (max-width: 760px) {
+  .menu-botao { display: inline-block; }
+  .menu-lista {
+    display: none; position: absolute; left: 0; right: 0; top: 100%;
+    flex-direction: column; align-items: stretch; background: var(--verde-floresta);
+    padding: 0.5rem 1.25rem 1rem;
+  }
+  .menu-controle:checked ~ .menu-lista { display: flex; }
+  .submenu-lista { display: block; position: static; background: transparent; border: 0; box-shadow: none; padding-left: 0.75rem; }
+  .submenu-lista a { color: var(--branco); }
+  .creditos-grade { grid-template-columns: 1fr; } /* celular */
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ---------- Página inicial ---------- */
+.heroi-inicio { background: linear-gradient(180deg, var(--ceu) 0%, var(--branco) 100%); }
+.heroi-inicio .conteudo-principal { padding-top: 4rem; padding-bottom: 3rem; }
+.heroi-titulo { font-size: clamp(2rem, 5.5vw, 3.4rem); max-width: 18ch; margin-bottom: 1rem; }
+.heroi-texto { max-width: 56ch; font-size: 1.1rem; color: var(--texto-suave); margin-bottom: 1.5rem; }
+.botoes-heroi { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.botao-principal, .botao-secundario {
+  display: inline-block; padding: 0.7rem 1.3rem; border-radius: 999px;
+  font-weight: 700; text-decoration: none; border: 2px solid var(--verde-floresta);
+}
+.botao-principal { background: var(--verde-floresta); color: var(--branco); }
+.botao-principal:hover { background: var(--verde-folha); border-color: var(--verde-folha); }
+.botao-secundario { color: var(--verde-floresta); background: var(--branco); }
+.botao-secundario:hover { background: var(--verde-musgo); }
+
+.secao-inicio-titulo { font-size: clamp(1.4rem, 3vw, 1.9rem); margin-bottom: 0.4rem; }
+.secao-inicio-texto { max-width: 62ch; color: var(--texto-suave); margin-bottom: 1.5rem; }
+
+.biomas-atalhos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.atalho-bioma {
+  display: block; text-decoration: none; color: var(--texto);
+  background: var(--verde-musgo); border-radius: var(--raio); padding: 1.1rem 1.2rem;
+  border-left: 6px solid var(--verde-folha);
+}
+.atalho-bioma:hover { background: #ddd5bd; }
+.atalho-bioma h3 { font-size: 1.05rem; margin-bottom: 0.25rem; }
+.atalho-bioma p { font-size: 0.92rem; color: var(--texto-suave); }
+
+.faixa-passos { background: var(--verde-floresta); color: var(--branco); }
+.faixa-passos h2 { color: var(--branco); }
+.lista-passos { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.25rem; }
+.lista-passos li { background: #ffffff14; border-radius: var(--raio); padding: 1.1rem; }
+.lista-passos strong { display: block; margin-bottom: 0.3rem; }
+.lista-passos a { color: #e9e2d0; }
+
+@media (max-width: 960px) { .biomas-atalhos { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) {
+  .biomas-atalhos, .lista-passos { grid-template-columns: 1fr; }
+  .heroi-inicio .conteudo-principal { padding-top: 2.5rem; }
+}
+
+/* ---------- Catálogo de espécies (biomas e aves exóticas) ---------- */
+.secao-bioma { scroll-margin-top: 5rem; padding: 2rem 0; border-bottom: 1px solid var(--borda); }
+.secao-bioma:last-of-type { border-bottom: 0; }
+.bioma-titulo { font-size: clamp(1.4rem, 3vw, 1.9rem); margin-bottom: 0.4rem; }
+.bioma-intro { max-width: 66ch; color: var(--texto-suave); margin-bottom: 1.25rem; }
+
+.cartao-especie {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 1.5rem;
+  background: var(--branco); border: 1px solid var(--borda); border-radius: var(--raio);
+  overflow: hidden;
+}
+.especie-foto { background: var(--verde-musgo); display: flex; flex-direction: column; }
+.especie-foto img { width: 100%; height: 100%; min-height: 240px; object-fit: cover; display: block; }
+.especie-credito { font-size: 0.8rem; color: var(--texto-suave); padding: 0.5rem 0.85rem; background: var(--verde-musgo); }
+.especie-corpo { padding: 1.25rem 1.25rem 1.4rem 0; }
+.especie-nome { font-size: 1.3rem; }
+.especie-cientifico { display: block; font-style: italic; color: var(--texto-suave); margin-bottom: 0.9rem; }
+.ficha-tecnica { display: grid; grid-template-columns: auto 1fr; gap: 0.35rem 0.9rem; margin-bottom: 1rem; font-size: 0.95rem; }
+.ficha-tecnica dt { font-weight: 700; color: var(--verde-floresta); }
+.ficha-tecnica dd { color: var(--texto); }
+.especie-curiosidade { background: var(--ceu); border-left: 5px solid var(--verde-folha); border-radius: 8px; padding: 0.7rem 0.9rem; font-size: 0.95rem; }
+.especie-curiosidade strong { color: var(--verde-floresta); }
+
+.menu-biomas-pagina { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.menu-biomas-pagina a {
+  text-decoration: none; padding: 0.4rem 0.9rem; border-radius: 999px;
+  background: var(--verde-musgo); color: var(--verde-floresta); font-weight: 700; font-size: 0.92rem;
+}
+.menu-biomas-pagina a:hover { background: #ddd5bd; }
+
+@media (max-width: 760px) {
+  .cartao-especie { grid-template-columns: 1fr; gap: 0; }
+  .especie-corpo { padding: 1.1rem; }
+}
+
+.marca-logo { height: 34px; width: auto; display: block; }
+.botao-principal:hover { background: var(--tronco); border-color: var(--tronco); }
+.botao-secundario { background: var(--verde-suave); border-color: var(--verde-suave); }
+.marca-logo { background: var(--branco); border-radius: 50%; padding: 3px; height: 38px; width: 38px; object-fit: contain; }
+body { background: var(--branco); }
+
+.rodape-site a { color: var(--verde-musgo); }
+
+/* ---------- Aves exóticas, dicas, galeria e contato ---------- */
+.lista-especies { display: grid; gap: 1.5rem; }
+.lista-dicas { list-style: none; counter-reset: dica; display: grid; gap: 1rem; max-width: 760px; }
+.item-dica { counter-increment: dica; position: relative; background: var(--verde-musgo); border-radius: var(--raio); padding: 1.1rem 1.2rem 1.1rem 4rem; }
+.item-dica::before { content: counter(dica); position: absolute; left: 1.1rem; top: 1.05rem; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--verde-floresta); color: var(--branco); font-weight: 700; display: grid; place-items: center; }
+.dica-titulo { font-size: 1.05rem; margin-bottom: 0.2rem; }
+.dica-texto { color: var(--texto-suave); font-size: 0.95rem; }
+
+.galeria-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; align-items: start; }
+.peca-visual { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--raio); overflow: hidden; }
+.peca-visual img { width: 100%; display: block; background: var(--verde-musgo); min-height: 140px; }
+.peca-visual figcaption { padding: 0.7rem 0.9rem; font-size: 0.92rem; color: var(--texto-suave); }
+.peca-story { grid-row: span 2; }
+
+.formulario-avistamento { display: grid; gap: 1rem; }
+.campo-grupo { display: grid; gap: 0.3rem; }
+.campo-grupo label { font-weight: 700; color: var(--verde-floresta); }
+.campo-grupo input, .campo-grupo select, .campo-grupo textarea {
+  font: inherit; padding: 0.6rem 0.75rem; border: 1px solid var(--borda); border-radius: 10px; background: #fff; color: var(--texto);
+}
+.campo-grupo input:focus, .campo-grupo select:focus, .campo-grupo textarea:focus { outline: 3px solid var(--verde-suave); border-color: var(--verde-floresta); }
+.formulario-aviso { font-size: 0.88rem; color: var(--texto-suave); }
+.formulario-avistamento .botao-principal { justify-self: start; cursor: pointer; font: inherit; font-weight: 700; }
+.formulario-mensagem { min-height: 1.5em; font-weight: 700; }
+.formulario-ok { color: var(--verde-floresta); }
+.formulario-erro { color: #9a3b2a; }
+
+@media (max-width: 960px) { .galeria-grade { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .galeria-grade { grid-template-columns: 1fr; } .peca-story { grid-row: auto; } }
+
+.qr-site { display: block; width: 160px; height: auto; margin: 0.75rem 0; border: 1px solid var(--borda); border-radius: 10px; background: #fff; padding: 6px; }
+.lista-especies .cartao-especie { scroll-margin-top: 5rem; }
+.especie-foto img { object-position: center; }
